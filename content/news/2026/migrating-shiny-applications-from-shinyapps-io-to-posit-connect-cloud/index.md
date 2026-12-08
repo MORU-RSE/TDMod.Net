@@ -2,7 +2,7 @@
 entry_type: post
 title: Migrating Shiny applications from shinyapps.io to Posit Connect Cloud
 date: 2026-12-08
-draft: true
+draft: false
 author: Tanaphum Wichaita
 summary: As shinyapps.io is being phased out, we have migrated our Shiny
   applications to Posit Connect Cloud. Find out how to access your favourite
