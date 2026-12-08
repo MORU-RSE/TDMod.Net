@@ -39,7 +39,7 @@ collections:
     delete: true
     extension: md
     format: yaml-frontmatter
-    preview_path: news/{{year}}/{{slug}}/
+    preview_path: news/{{dirname}}/
     filter: { field: entry_type, value: post }
     summary: "{{title}} - {{date}}"
     sortable_fields:
@@ -92,7 +92,7 @@ collections:
     delete: true
     extension: md
     format: yaml-frontmatter
-    preview_path: publications/{{year}}/{{slug}}/
+    preview_path: publications/{{dirname}}/
     filter: { field: entry_type, value: post }
     summary: "{{title}} - {{date}}"
     sortable_fields:
@@ -145,7 +145,7 @@ collections:
     delete: true
     extension: md
     format: yaml-frontmatter
-    preview_path: jobs/{{year}}/{{slug}}/
+    preview_path: jobs/{{dirname}}/
     filter: { field: entry_type, value: post }
     summary: "{{title}} - {{date}}"
     sortable_fields:
